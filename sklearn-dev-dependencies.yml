@@ -1,0 +1,9 @@
+name: sklearn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - meson-python
+  - ninja
+  - meson
+  - cython

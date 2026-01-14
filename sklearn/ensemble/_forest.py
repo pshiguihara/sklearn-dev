@@ -326,6 +326,7 @@ class BaseForest(MultiOutputMixin, BaseEnsemble, metaclass=ABCMeta):
 
     @_fit_context(prefer_skip_nested_validation=True)
     def fit(self, X, y, sample_weight=None):
+        print("Bosque: iniciando entrenamiento")
         """
         Build a forest of trees from the training set (X, y).
 
@@ -880,6 +881,7 @@ class ForestClassifier(ClassifierMixin, BaseForest, metaclass=ABCMeta):
         return y, expanded_class_weight
 
     def predict(self, X):
+        print("Bosque de árboles: Inferencia")
         """
         Predict class for X.
 

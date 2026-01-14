@@ -370,6 +370,7 @@ class LinearClassifierMixin(ClassifierMixin):
         )
 
     def predict(self, X):
+        print("Regresión logística: inferencia")
         """
         Predict class labels for samples in X.
 

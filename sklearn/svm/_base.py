@@ -160,6 +160,7 @@ class BaseLibSVM(BaseEstimator, metaclass=ABCMeta):
 
     @_fit_context(prefer_skip_nested_validation=True)
     def fit(self, X, y, sample_weight=None):
+        print("Máquinas de Vectores de Soporte: iniciando entrenamiento")
         """Fit the SVM model according to the given training data.
 
         Parameters
@@ -426,6 +427,7 @@ class BaseLibSVM(BaseEstimator, metaclass=ABCMeta):
             )
 
     def predict(self, X):
+        print("Máquinas de Vectores de Soporte: iniciando inferencia")
         """Perform regression on samples in X.
 
         For a one-class model, +1 (inlier) or -1 (outlier) is returned.

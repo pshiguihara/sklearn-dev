@@ -507,6 +507,7 @@ class BaseDecisionTree(MultiOutputMixin, BaseEstimator, metaclass=ABCMeta):
         return X
 
     def predict(self, X, check_input=True):
+        print("Realizando inferencia")
         """Predict class or regression value for X.
 
         For a classification model, the predicted class for each sample in X is
@@ -995,6 +996,7 @@ class DecisionTreeClassifier(ClassifierMixin, BaseDecisionTree):
 
     @_fit_context(prefer_skip_nested_validation=True)
     def fit(self, X, y, sample_weight=None, check_input=True):
+        print("Proceso de entrenamiento iniciado")
         """Build a decision tree classifier from the training set (X, y).
 
         Parameters
